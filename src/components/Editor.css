@@ -1,0 +1,52 @@
+.editor-wrapper {
+  background: white;
+  min-height: 1123px;
+  width: 794px;
+  position: relative;
+  box-shadow: 0 0 6px rgba(0, 0, 0, 0.15);
+  overflow: visible;
+}
+
+.watermark {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) rotate(-45deg);
+  font-size: 100px;
+  color: rgba(200, 200, 200, 0.2);
+  pointer-events: none;
+  user-select: none;
+  white-space: nowrap;
+  z-index: 10;
+}
+
+.char-count {
+  position: absolute;
+  bottom: 8px;
+  left: 12px;
+  font-size: 12px;
+  color: #666;
+  user-select: none;
+}
+
+.page-count {
+  position: absolute;
+  bottom: 8px;
+  right: 12px;
+  font-size: 12px;
+  color: #666;
+  user-select: none;
+}
+
+.page {
+  box-sizing: border-box;
+  border: 1px solid #ccc;
+  margin-bottom: 24px;
+  background: white;
+}
+.page-break {
+  page-break-after: always;
+  border: none;
+  margin: 0;
+  padding: 0;
+}

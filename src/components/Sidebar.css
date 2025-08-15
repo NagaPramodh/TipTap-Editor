@@ -1,0 +1,55 @@
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  padding: 12px 16px;
+  font-size: 14px;
+  border-right: 1px solid #ccc;
+  height: 100vh;
+  overflow-y: auto;
+}
+
+.sidebar h2 {
+  margin-bottom: 16px;
+  font-weight: 600;
+  font-size: 18px;
+}
+
+.sidebar label {
+  margin-bottom: 12px;
+  display: flex;
+  flex-direction: column;
+  font-weight: 500;
+}
+
+.sidebar input[type="text"],
+.sidebar input[type="number"] {
+  padding: 6px 8px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  margin-top: 4px;
+}
+
+.sidebar input[type="range"] {
+  width: 100%;
+  margin-top: 8px;
+}
+
+.char-count-display {
+  margin-top: 12px;
+  font-weight: 600;
+}
+
+.sidebar button {
+  padding: 10px 14px;
+  font-size: 15px;
+  cursor: pointer;
+  border: none;
+  background-color: #007bff;
+  color: white;
+  border-radius: 4px;
+}
+
+.sidebar button:hover {
+  background-color: #0056b3;
+}
